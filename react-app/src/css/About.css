@@ -1,0 +1,20 @@
+.about-container {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+
+.about-container h2 {
+  color: var(--primary-color);
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-content {
+  color: var(--text-color);
+  line-height: 1.8;
+}
